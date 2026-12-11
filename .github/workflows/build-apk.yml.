@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       zip:
-        description: "اسم ملف الـ zip في المستودع (اتركه فارغًا لأول ملف zip)"
+        description: "zip file name in the repository (leave empty for the first zip)"
         required: false
         default: ""
 
